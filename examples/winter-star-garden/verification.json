@@ -1,0 +1,74 @@
+{
+  "sourceA": "https://github.com/anteloc/ldraw-lib/blob/606be1421f6c353d9f23f6c467e0be1812280455/models/75969-1.mpd",
+  "author": "Stefan Frenz [smf]",
+  "license": "CCAL 2.0",
+  "towerParts": 925,
+  "gardenParts": 353,
+  "total": 1278,
+  "dependencies": 664,
+  "towerBounds": {
+    "lo": [
+      -127.494471594,
+      -1010,
+      -634.4860000000001
+    ],
+    "hi": [
+      300,
+      8,
+      240
+    ]
+  },
+  "gardenBounds": {
+    "lo": [
+      -170,
+      -122,
+      -30
+    ],
+    "hi": [
+      790,
+      8,
+      550
+    ]
+  },
+  "placement": {
+    "matrix": [
+      0,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "translation": [
+      232.75699999999995,
+      0,
+      -342
+    ],
+    "combinedBounds": {
+      "lo": [
+        -170,
+        -1010,
+        -469.494471594
+      ],
+      "hi": [
+        867.2429999999999,
+        8,
+        550
+      ]
+    }
+  },
+  "triangles": 679311,
+  "glb": {
+    "nodes": 1278,
+    "meshes": 310,
+    "materials": 35,
+    "geometryBytes": 18670680
+  },
+  "notes": [
+    "Real part meshes, 2-sided triangles/quads; no texture mapping, optional lines or transparent compositing in PNG.",
+    "Placement side by side; mechanical fit, connections, collision inside extension and inventory equivalence have not been checked by BrickBuilderMCP."
+  ]
+}

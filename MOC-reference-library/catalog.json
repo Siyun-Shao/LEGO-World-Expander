@@ -1,0 +1,436 @@
+{
+  "schema_version": 1,
+  "description": "Context-sensitive index of environmental objects and transferable building techniques for independent ideation, modeling, and leftover-driven expansion.",
+  "items": [
+    {
+      "id": "nova-street-lantern",
+      "name": "Street lantern",
+      "category": "Streetscape",
+      "form": "Freestanding",
+      "tags": [
+        "streetlight",
+        "lamppost",
+        "round brick",
+        "transparent element",
+        "no large base"
+      ],
+      "lesson": "Stack cylindrical parts, a transparent shade, and a dish cap; adapt height and colors.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/street-lantern/street-lantern.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "ldraw-nova; lamp vocabulary from Marc Giraudet [Mad_Marc]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-street-lantern/street-lantern.mpd",
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "nova-swivel-armchair",
+      "name": "Sideways-built armchair",
+      "category": "Furniture",
+      "form": "Freestanding",
+      "tags": [
+        "chair",
+        "furniture",
+        "SNOT",
+        "sideways building"
+      ],
+      "lesson": "Sideways-mounted smooth arms; study the relationship of seat, arms, and support.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/swivel-armchair/preview.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "ldraw-nova reference catalog",
+        "Philippe Hurbain [Philo]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-swivel-armchair/preview.mpd",
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "nova-warehouse-forklift",
+      "name": "Small forklift",
+      "category": "Transport",
+      "form": "Freestanding",
+      "tags": [
+        "vehicle",
+        "forklift",
+        "wheel",
+        "axle",
+        "mast"
+      ],
+      "lesson": "Wheel and axle assembly, mast shape and compact vehicle silhouette; not a validated working lift.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/warehouse-forklift/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Robert Paciorek [bercik]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-warehouse-forklift/source.mpd",
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "nova-xmas-tree",
+      "name": "Small Christmas tree structure",
+      "category": "Nature",
+      "form": "Freestanding or local greenery",
+      "tags": [
+        "tree",
+        "conifer",
+        "vegetation",
+        "SNOT",
+        "multi-directional construction"
+      ],
+      "lesson": "Central trunk, four-way connectors and balanced branches; study of a set structure, not an original standalone MOC.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/10267-christmas-tree/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Orion Pobursky [OrionP]",
+        "Gerald Lasser [GeraldLasser]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-xmas-tree/source.mpd",
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "nova-tree-trunk",
+      "name": "Tree trunk and roots",
+      "category": "Nature",
+      "form": "Local structure",
+      "tags": [
+        "tree",
+        "root",
+        "trunk",
+        "curve",
+        "rotated assembly"
+      ],
+      "lesson": "Build horizontally then rotate upright; use curved parts for roots. Branches require separate verification. Set-structure study.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/21325-tree-trunk/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Vincent Messenet [Cheenzo]",
+        "Gerald Lasser [GeraldLasser]",
+        "Philippe Hurbain [Philo]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-tree-trunk/source.mpd",
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "nova-chameleon",
+      "name": "Chameleon construction study",
+      "category": "Animals",
+      "form": "Freestanding",
+      "tags": [
+        "animal",
+        "reptile",
+        "ball joint",
+        "angled connection"
+      ],
+      "lesson": "Multicolored body, angled eyes and ball-jointed limbs; set-structure study.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/31031-chameleon/source.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "Marc Giraudet [Mad_Marc]"
+      ],
+      "license": "CC BY 2.0 (CCAL 2.0 header)",
+      "scope": "upstream-construction",
+      "local_model": "models/nova-chameleon/source.mpd",
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "nova-cat",
+      "name": "Brick-built cat",
+      "category": "Animals",
+      "form": "Freestanding",
+      "tags": [
+        "cat",
+        "small animal",
+        "head",
+        "joint"
+      ],
+      "lesson": "Angled head, clip/bar connections, legs and feet; file-level redistribution permission unclear.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/cat/cat.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "LEGO Digital Designer 4.3 (source header); preparation by ldraw-nova"
+      ],
+      "license": "File-level license not confirmed",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "nova-parrot",
+      "name": "Brick-built parrot",
+      "category": "Animals",
+      "form": "Freestanding",
+      "tags": [
+        "bird",
+        "small animal",
+        "head",
+        "feathers",
+        "SNOT"
+      ],
+      "lesson": "Multi-directional assembly for a recognizable head, beak and wings; file-level redistribution permission unclear.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/blob/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/parrot/parrot.mpd",
+      "source_repo": "anteloc/ldraw-nova",
+      "source_commit": "379be7a4c7b0954a4bc87ac8690ba92dd770630e",
+      "authors": [
+        "marco9999; preparation by ldraw-nova"
+      ],
+      "license": "File-level license not confirmed",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "dats-busstop",
+      "name": "Bus stop",
+      "category": "Streetscape",
+      "form": "Freestanding",
+      "tags": [
+        "bus",
+        "stop",
+        "roof",
+        "streetscape"
+      ],
+      "lesson": "Small shelter and canopy; no full street base needed.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/infrastructure_busstop.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-busstop/infrastructure_busstop.ldr",
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "dats-streetlamp",
+      "name": "Three-piece streetlight",
+      "category": "Streetscape",
+      "form": "Freestanding",
+      "tags": [
+        "lamppost",
+        "streetlight",
+        "round element",
+        "low part count"
+      ],
+      "lesson": "Use a molded lamp post, a clear round element and a dish for a recognizable low-part-count silhouette.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/infrastructure_streetlamp_02.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-streetlamp/infrastructure_streetlamp_02.ldr",
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "dats-park1",
+      "name": "Small park and playground 1",
+      "category": "Local scenery",
+      "form": "Local scene or extractable objects",
+      "tags": [
+        "park",
+        "playground",
+        "seesaw",
+        "sandpit",
+        "small scene"
+      ],
+      "lesson": "Submodels include seesaw, sandpit and rotating equipment; inspect individual structures rather than copying the entire park base.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/building_049_smallpark01.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-park1/building_049_smallpark01.mpd",
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "dats-park2",
+      "name": "Small park and playground 2",
+      "category": "Local scenery",
+      "form": "Local scene or extractable objects",
+      "tags": [
+        "park",
+        "playground",
+        "slide",
+        "ladder",
+        "small scene"
+      ],
+      "lesson": "Submodels include slide, ladder and rotating equipment; adapt to target scale.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/building_050_smallpark02.mpd",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-park2/building_050_smallpark02.mpd",
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "dats-mailbox",
+      "name": "Small mailbox",
+      "category": "Streetscape",
+      "form": "Freestanding",
+      "tags": [
+        "mailbox",
+        "box",
+        "post",
+        "street amenity"
+      ],
+      "lesson": "Box, door and post support; redesign with basic bricks if specialty pieces are absent.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/infrastructure_mailbox.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-mailbox/infrastructure_mailbox.ldr",
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "dats-trashcan",
+      "name": "Trash can",
+      "category": "Streetscape",
+      "form": "Freestanding",
+      "tags": [
+        "trash can",
+        "street amenity",
+        "low part count"
+      ],
+      "lesson": "A single specialty element represents the object; low-part-count inspiration, not a basic-brick construction.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/infrastructure_trashcan.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Michael Horvath"
+      ],
+      "license": "CC BY-SA 4.0",
+      "scope": "source-licensed",
+      "local_model": "models/dats-trashcan/infrastructure_trashcan.ldr",
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "dats-marketstall",
+      "name": "Small market stall",
+      "category": "Streetscape",
+      "form": "Freestanding",
+      "tags": [
+        "stall",
+        "canopy",
+        "post",
+        "street amenity"
+      ],
+      "lesson": "Posts, overhead cover and stall space; author identified but no file-level license confirmed.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/building_081_marketstall.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Kevin Wilson"
+      ],
+      "license": "File-level license not confirmed",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "dats-lamp1",
+      "name": "Stacked-round-brick streetlight",
+      "category": "Streetscape",
+      "form": "Freestanding",
+      "tags": [
+        "cylinder",
+        "streetlight",
+        "stacking"
+      ],
+      "lesson": "Round-brick lamp column; author or permission unclear, do not copy the file.",
+      "source_url": "https://github.com/mjhorvath/Datsville/blob/bb7d1f2e88083c5787f64bfd8b59481ebdd9481e/models_source/infrastructure_streetlamp_01.ldr",
+      "source_repo": "mjhorvath/Datsville",
+      "source_commit": "bb7d1f2e88083c5787f64bfd8b59481ebdd9481e",
+      "authors": [
+        "Unknown"
+      ],
+      "license": "File-level license not confirmed",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "nova-park-bench",
+      "name": "Park bench",
+      "category": "Streetscape",
+      "form": "Freestanding",
+      "tags": [
+        "bench",
+        "seating",
+        "park"
+      ],
+      "lesson": "Seat and backrest construction; upstream marked hold, not verified or directly reusable.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/tree/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/park-bench",
+      "license": "File-level license not confirmed",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "nova-small-ornamental-tree",
+      "name": "Small ornamental tree",
+      "category": "Nature",
+      "form": "Freestanding or local greenery",
+      "tags": [
+        "tree",
+        "vegetation",
+        "park"
+      ],
+      "lesson": "Compact layered foliage; upstream marked hold, inspiration only.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/tree/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/small-ornamental-tree",
+      "license": "File-level license not confirmed",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    },
+    {
+      "id": "nova-sakura-garden",
+      "name": "Garden substructures",
+      "category": "Nature",
+      "form": "Local structure in a larger scene",
+      "tags": [
+        "garden",
+        "bridge",
+        "lantern",
+        "tree",
+        "water"
+      ],
+      "lesson": "Inspect bridge, lantern, tree and water features as technique references; do not import the complete base or layout.",
+      "source_url": "https://github.com/anteloc/ldraw-nova/tree/379be7a4c7b0954a4bc87ac8690ba92dd770630e/examples/sakura-garden",
+      "license": "File-level license not confirmed",
+      "scope": "reference-only",
+      "local_model": null,
+      "physical_validation": "Not performed by this project; validate with actual inventory, geometry, connections and stability."
+    }
+  ]
+}
