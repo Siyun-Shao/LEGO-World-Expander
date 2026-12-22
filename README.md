@@ -8,10 +8,10 @@ This is an early experimental project. The current release contains a general-pu
 
 ## Examples
 
-| Winter Star Garden | Midnight Metropole |
+| Hogwarts Herbology Nursery | Midnight Metropole |
 | --- | --- |
-| Set 75969 + donor 21334 | Set 10297 + donor 21334 |
-| ![Winter Star Garden combined render](examples/winter-star-garden/overview.png) | ![Midnight Metropole combined render](examples/midnight-metropole/overview.png) |
+| Set 75969 + donors 10340 & 10311 | Set 10297 + donor 21334 |
+| ![Hogwarts Herbology Nursery combined render](examples/winter-star-garden/overview.png) | ![Midnight Metropole combined render](examples/midnight-metropole/overview.png) |
 | [Design notes and expansion model](examples/winter-star-garden/README.md) | [Design notes and expansion model](examples/midnight-metropole/README.md) |
 
 Both previews are rendered from actual digital brick layouts and LDraw geometry, not AI-generated concept art. The preserved main sets are community models; their sources are credited in each example. Physical connection, collision and stability checks remain incomplete.
@@ -46,7 +46,7 @@ If your agent can access this repository, point it to the [MOC reference library
 
 | File or folder | Purpose |
 | --- | --- |
-| [CREATIVE-PROMPT.md](CREATIVE-PROMPT.md) | Current universal design prompt (v0.5) |
+| [CREATIVE-PROMPT.md](CREATIVE-PROMPT.md) | Current universal design prompt (v0.6) |
 | [AGENTS.md](AGENTS.md) | Instructions for repository-aware coding agents |
 | [MOC-reference-library/](MOC-reference-library/) | Searchable technique index, provenance, and licensed reference files |
 | [examples/](examples/) | Two latest digital demonstrations, model data and previews |
@@ -60,3 +60,4 @@ If your agent can access this repository, point it to the [MOC reference library
 - Source data and contributors are credited in the reference library and example READMEs. Third-party reference models remain under their own stated licenses. The original project content has no repository-wide license at this time; publication does not itself grant general reuse permissions.
 
 LEGO is a trademark of the LEGO Group. This independent fan/research project is not sponsored, endorsed or affiliated with the LEGO Group.
+

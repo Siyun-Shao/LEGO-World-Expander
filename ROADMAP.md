@@ -4,7 +4,7 @@ The objective is to improve a reusable creative workflow, not to maximize piece 
 
 ## Current state
 
-- Universal creative prompt v0.5, incorporating independent idea generation, contextual reference discovery, flexible environmental modules, inventory boundaries and iterative expansion.
+- Universal creative prompt v0.6 compares reversible additions, transitions at the subject boundary and independent scenery. It tracks donor constraints and specifies staged geometry, connection and stability checks.
 - Initial reference library: 19 indexed entries, including 12 local source models with stated file-level licenses.
 - Two cases with real-geometry combined renders and editable original expansion models. Neither is a physically validated construction guide.
 
@@ -23,3 +23,4 @@ The objective is to improve a reusable creative workflow, not to maximize piece 
 - No official compatibility guarantee for community models or specific software.
 - Reference coverage is deliberately incomplete; absence of a reference does not limit creativity.
 - Original project content has no chosen repository-wide license yet; third-party files retain their individual stated licenses.
+

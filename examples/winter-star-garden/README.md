@@ -1,47 +1,45 @@
-# Winter Star Garden
+# Hogwarts Herbology Nursery
 
-**Preserved set:** 75969 Hogwarts Astronomy Tower · **Donor:** 21334 Jazz Quartet
+**Preserved set:** 75969 Hogwarts Astronomy Tower · **Donors:** 10340 Wreath and 10311 Orchid
 
-![Combined model render](overview.png)
+![Hogwarts Astronomy Tower and its outdoor nursery](overview.png)
 
-This early creative test combines a preserved community reconstruction of the Astronomy Tower with an original winter landscape and an astronomical courtyard. It began as an approximate expansion-only prototype; the latest case combines both subjects and renders real LDraw part geometry. It predates prompt v0.5 and is an exploratory example, not a claim that the current prompt reproduces exactly this result.
+A leaf canopy shades the growing bench beside the Hogwarts greenhouse. Across the aisle, a low seedbed and a potting table leave room to tend the plants. A small seedling crate stands by the open bed. Its two handles are built into the short ends, and the crate has its own submodel so it can be repositioned independently. The canopy uses foliage from the wreath. The specimen orchid uses white shield elements as petals, and sand-blue planter plates reappear in the nursery foundations.
 
-## Modules and material use
+## Modules and donor inventory
 
-| Module | Donor pieces |
+| Expansion module | Pieces |
 | --- | ---: |
-| Winter rock courtyard | 135 |
-| Golden star garden | 78 |
-| Snow bank | 15 |
-| Stone approach extension | 13 |
-| High rock ridge | 24 |
-| Stone balustrade | 18 |
-| Outdoor reading niche | 15 |
-| Grand approach | 55 |
-| **Total** | **353** |
+| Shaded growing bed with orchid | 110 |
+| Open seedbed | 39 |
+| Potting table | 33 |
+| Portable seedling crate | 26 |
+| **Total** | **208** |
 
-The theoretical standard donor inventory contains 1,606 regular pieces (excluding spares). 353 parts were used in eight original submodels; 1,253 theoretically remain (about 22.0% used). The prototype checked 50 part/color groups against BrickLink's regular inventory; the latest combined render reused that model and ledger rather than rechecking the complete inventory. Actual physical shortages are unknown.
+| Donor set | Regular inventory | Used | Remaining |
+| --- | ---: | ---: | ---: |
+| 10340 Wreath | 1,194 | 169 | 1,025 |
+| 10311 Orchid | 608 | 39 | 569 |
+| **Both donors** | **1,802** | **208** | **1,594** |
+
+The crate adds 23 wreath pieces and three sand-blue orchid plates. The theoretical inventory excludes spares and includes one brick separator per set, leaving 1,592 unused building pieces after both separators are set aside.
 
 ## Files
 
-- [Original expansion MPD](expansion.mpd): eight editable independent submodels; requires an LDraw part library. The tower is not embedded in this public file.
-- [Inventory](inventory.csv): part/color budget and per-module allocation.
-- [Verification record](verification.json): geometry, placements and combined-render evidence.
-- [Alternative view](alternate-view.png), [rear view](rear-view.png): rendered from the same combined model.
-
-The source tower is credited below and can be obtained separately. This public edition intentionally omits the full imported subject model, combined GLB, large geometry/cache bundles and superseded prototypes.
+- [Expansion model](expansion.mpd) — four editable LDraw submodels. Open with a compatible editor and an LDraw parts library. The preserved tower appears in the renders and can be obtained separately below.
+- [Inventory ledger](inventory.csv) — donor, part, color, module allocations and balances.
+- [Verification record](verification.json) — placement counts, measured bounds, scan findings and scope.
+- [Alternative view](alternate-view.png) and [rear view](rear-view.png) — additional angles on the same combined layout.
 
 ## Evidence and limitations
 
-- 925 tower placement records + 353 expansion placement records = 1,278 combined placements. The renderer resolved 664 external DAT dependencies. These are digital model records, not a verification of the official retail set count.
-- The tower and expansion are arranged side by side, with a 12 LDU (approximately 4.8 mm) boundary gap along Z. There is no claimed mechanical attachment. The rendering uses simplified two-sided flat shading, without full transparency/texture representation.
-- Internal collisions, valid physical connections, actual part availability and stability remain unverified. No construction instructions or BrickBuilderMCP certification are claimed.
-- In a future iteration, improve natural rock/tree forms and consider more freestanding environmental MOCs rather than automatically adding large bases.
+The combined scene contains 925 placement records from the community tower and 208 from the nursery. All four nursery modules sit at the same ground level. Their bounding boxes are separated from each other and from the tower. The crate sits approximately 10 mm from the open seedbed at the closest separating axis.
+
+The expansion mesh scan considered 612 candidate pairs and reported six intersections inherited from the first three modules: four stem-to-flower contacts and two clip-to-shield contacts. The crate added no new flags. Its simplified connection graph links all 26 pieces. These checks do not establish clutch strength, handle load capacity or stability under gravity. Physical test building is outstanding. PNG lighting, glazing and textures are simplified.
 
 ## Sources and attribution
 
-- Preserved tower reconstruction: [75969-1.mpd, anteloc/ldraw-lib, commit 606be1421f6c353d9f23f6c467e0be1812280455](https://github.com/anteloc/ldraw-lib/blob/606be1421f6c353d9f23f6c467e0be1812280455/models/75969-1.mpd), Stefan Frenz [smf], CCAL 2.0 / [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Source arrangement preserved; positioning in the combined scene and rendered lighting differ.
-- Genuine LDraw geometry and color table: same upstream repository and commit; original LDraw contributors and file-specific license notices apply.
-- Donor inventory: [BrickLink 21334-1](https://v2.bricklink.com/en-us/catalog/set/21334-1/inventory).
+- Tower reconstruction: [75969-1.mpd by Stefan Frenz (smf), pinned source](https://github.com/anteloc/ldraw-lib/blob/606be1421f6c353d9f23f6c467e0be1812280455/models/75969-1.mpd), CCAL 2.0 / [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). The renders retain the source arrangement and add the nursery.
+- [LDraw parts and color definitions](https://library.ldraw.org/) from the credited LDraw authors, under their file-specific licenses. Stem-to-flower placements follow Massimo Maso's 24855c01 shortcut, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Donor inventory: [Rebrickable inventory data](https://rebrickable.com/downloads/), inventory IDs 238928 (10340-1) and 133716 (10311-1). Actual stock may vary.
 
-The images depict the attributed community reconstruction alongside the project's new design. They are model-derived renders, not official set images or real-world photographs.
