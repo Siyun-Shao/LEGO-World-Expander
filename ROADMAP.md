@@ -4,9 +4,9 @@ The objective is to improve a reusable creative workflow, not to maximize piece 
 
 ## Current state
 
-- Universal creative prompt v0.6 compares reversible additions, transitions at the subject boundary and independent scenery. It tracks donor constraints and specifies staged geometry, connection and stability checks.
+- The [v0.7 prompt](WORLD-EXPANDER-PROMPT.md) compares reversible additions, transitions at the subject boundary and independent scenery. It adds visual review of object shapes, roof edges, stud placement and interiors, tracks donor constraints and specifies staged geometry, connection and stability checks.
 - Initial reference library: 19 indexed entries, including 12 local source models with stated file-level licenses.
-- Two cases with real-geometry combined renders and editable original expansion models. Neither is a physically validated construction guide.
+- [Tide Bay](examples/tide-bay/README.md) documents three iterations with combined renders, editable expansions and inventory ledgers. Physical testing remains open.
 
 ## Research directions
 
